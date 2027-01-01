@@ -1,6 +1,6 @@
 import csv
 import sqlite3
-
+# This script reads data from a CSV file and loads it into an SQLite database.
 csv_path = r"house-prices-advanced-regression-techniques\train.csv"
 db_path = "housing.db"
 

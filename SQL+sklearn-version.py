@@ -46,3 +46,9 @@ rf_val_mae = mean_absolute_error(rf_val_predictions, val_y)
 
 # printing the mean absolute error for the SQL + Random Forest Model
 print("Validation MAE for SQL + Random Forest Model: {:,.0f}".format(rf_val_mae))
+
+# run the model on a sample house
+# Order: [LotArea, YearBuilt, FirstFlrSF, SecondFlrSF, FullBath, BedroomAbvGr, TotRmsAbvGrd]
+sample_house = [[8500, 2005, 1200, 800, 2, 3, 7]]
+predicted_price = rf_model.predict(sample_house)[0]
+print(f"Estimated Price for Sample House: ${predicted_price:,.0f}")
